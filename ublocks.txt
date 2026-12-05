@@ -19,6 +19,7 @@ ithome.com##.placeholder:has(.tip)
 itdog.cn##header
 itdog.cn##.gg_link
 itdog.cn##.top-recruit-notice-wrap
+tool.chinaz.com##.backtoTop
 52ybcj.com##.footer-site-widget
 52ybcj.com##.slide-mail-box
 52ybcj.com##.copyright-post

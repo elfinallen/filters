@@ -16,6 +16,7 @@
 ||apphot.cc/wp-content/plugins/
 ||appinn.com/wp-content/plugins/
 ||freedidi.com/wp-content/plugins/
+||chinaz.com/common/js/DD
 ||ithome.com/api/news/
 ||ithome.com/js/pwa/
 ||ithome.com/js/common/jump-app
@@ -102,6 +103,7 @@ _promo
 _reklam
 _sponsor
 .sponsor
+assets/ads/
 /AdsID
 /AdsTarget
 /abtest
@@ -134,6 +136,7 @@ _sponsor
 /guesslike
 /instantpage
 /jpush
+/js/vendor
 /lazyad
 /lianmeng
 /mobads
@@ -388,6 +391,7 @@ _track_event
 /clickcount.
 /clicks.
 /clicktrack
+/clipboard.min.js
 /clk?
 /cls/check
 /cls_report?
@@ -431,7 +435,6 @@ _track_event
 /evercookie
 /evergage
 /exactag
-/fancybox
 /fbevents
 /fingerprint
 /fingerprint2
@@ -534,6 +537,7 @@ _track_event
 /metric
 /mistat
 /mpulse.
+/monitor-sdk
 /mtracking.
 /new-relic.
 /newrelic
@@ -655,6 +659,8 @@ _track_event
 /wstat.
 /wstats.
 ! --> Annoyance
+/js/share.js
+/share-sdk.min.js
 -cookie.js
 -cookie.min.js
 -cookies.js
@@ -768,3 +774,5 @@ _cookiesaccept
 /socialshare
 /wechatshare
 /weixin-share
+/share/weixin
+/js/jweixin
