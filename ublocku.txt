@@ -1,20 +1,43 @@
-! Title: ublock Generic
-! Description: Generic Filter, block AD & Tracker & Annoyance, more aggressive than popular filters.
-! Homepage: https://github.com/elfinallen/filters
+! Title: ublock URL
+! Description: URL Filter, block AD & Tracker & Annoyance, more aggressive than popular filters.
 ! Expires: 5 days
+! --> popular
+||fenxm.com/zb_users/upload/2022/03/
+||52ybcj.com/wp-content/uploads/2023/07/HK-
+||dnsdblookup.com/image/banana/
+||dnsdblookup.com/static/api/js/
+||v2ex.com/b/
+||v2ex.com/pro/
+||a.apkpures.xyz/dt_
+||apkpure.com/api-shares
+||apkpure.com/static-2/assets/js/
+||ipadown.com/tophub/assets/js/
+||xiaoyi.vc/wp-content/uploads/
+||apphot.cc/wp-content/plugins/
+||appinn.com/wp-content/plugins/
+||freedidi.com/wp-content/plugins/
+||ithome.com/api/news/
+||ithome.com/js/pwa/
+||ithome.com/js/common/jump-app
+||ithome.com/file/dylive/
+||itdog.cn/assets/site/js/dom-to-image
+||outlook.live.com/ows/api/beta/Premium
+||outlook.live.com/owa/service.svc?action=Subscribe
+||static.microsoft/owamail/hashed-v1/scripts/owa.worker.Subscribe
+||baike.baidu.com/api/usercenter
+||baike.baidu.com/api/wikiad/
+||baike.baidu.com/api/second
+||baike.baidu.com/api/discussion
+||baike.baidu.com/discussion
+||baike.baidu.com/smartapp/discussion
+||baike.baidu.com/smartapp/appui/ad/
+||baike.baidu.com/lemma/api/guesslike
+||baike.baidu.com/lemma/api/baijiahao
+||baike.baidu.com/tashuo
 ! --> App
 /appmanager
 /appmeasurement
 /app-measurement
-/download_app
-/applinks
-/callApp
-/pullApp
-/openapp
-/open-app
-/open_app
-/jump-app
-/to_app
 /applog
 ! --> anti-adblock
 -adblock
@@ -600,7 +623,6 @@ _track_event
 /v1/collect
 /v1/event
 /v1/identify
-/v1/log
 /v1/metric
 /v1/report
 /v1/rum
@@ -746,11 +768,3 @@ _cookiesaccept
 /socialshare
 /wechatshare
 /weixin-share
-! --> CSS
-##.ad
-##.ads
-##.adsbygoogle
-##[id*="sponsor"i]
-##[id*="promotion"i]
-##[class*="sponsor"i]
-##[class*="promotion"i]

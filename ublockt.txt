@@ -1,23 +1,31 @@
 ! Title: ublock Test
 ! Description: Experiment DNS Filter.
-! Homepage: https://github.com/elfinallen/filters
 ! Expires: 5 days
--adnet.
--mon.
--pglstatp.
-.pglstatp-
-/pglstatp-
+-abtest
+/abtest
+-adnet
+/adnet
+-applog
+/applog
+-sentry
+.sentry
+/sentry
+-pglstatp
+.pglstatp
+/pglstatp
+-pangolin
+.pangolin
+/pangolin
 ||ad-*^
 ||ad.*^
 ||adapi.*^
 ||adcdn.*^
 ||adgeo.*^
+||adimg.*^
 ||adm-*^
 ||adm.*^
 ||adn-*^
 ||adn.*^
-||adnet-*^
-||adnet.*^
 ||ads-*^
 ||ads.*^
 ||adsdk.*^
@@ -29,8 +37,6 @@
 ||advertising.*^
 ||adx-*^
 ||adx.*^
-||abtest-*^
-||abtest.*^
 ||cpro.*^
 ||jads.*^
 ||jpush.*^
@@ -38,7 +44,6 @@
 ||push.*^
 ||24log.*^
 ||adlog.*^
-||adxlog.*^
 ||adtrack-*^
 ||adtrack.*^
 ||analytics-*^
@@ -107,7 +112,11 @@
 ||report.*^
 ||reports-*^
 ||reports.*^
+||sensor.*^
+||sensors.*^
+||stat.*^
 ||stun.*^
+||telemetry.*^
 ||tjlog.*^
 ||tongji.*^
 ||trace.*^

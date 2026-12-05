@@ -1,13 +1,13 @@
 ## Description
-Ad Block Filters modified from popular filters, more **efficiency** and **aggressive** .
+Adblock Filters modified from popular filters, more **efficiency** and **aggressive** .
 
 ## Subscription
 
-DNS Filter:	[Adguard DNS](https://raw.githubusercontent.com/elfinallen/filtersmod/main/adgdns.txt)	[ublock DNS](https://raw.githubusercontent.com/elfinallen/filters/main/ublockd.txt)
+DNS Filter：https://raw.githubusercontent.com/elfinallen/filters/main/ublockd.txt
 
-Generic Filter：https://raw.githubusercontent.com/elfinallen/filters/main/ublockg.txt
+URL Filter：https://raw.githubusercontent.com/elfinallen/filters/main/ublocku.txt
 
-Specific Filter：https://raw.githubusercontent.com/elfinallen/filters/main/ublocks.txt
+CSS Filter：https://raw.githubusercontent.com/elfinallen/filters/main/ublocks.txt
 
 ## References
 
