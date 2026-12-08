@@ -1,6 +1,7 @@
 ! Title: ublock CSS
 ! Description: CSS Filter, block Ad & Annoyance.
 ! Expires: 5 days
+duck.ai##aside
 lzizy.com##header
 lzizy.com##.lzm3u8
 lzizy.com##.liangzi

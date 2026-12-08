@@ -2,6 +2,11 @@
 ! Description: URL Filter, block AD & Tracker & Annoyance, more aggressive than popular filters.
 ! Expires: 5 days
 ! --> popular
+||try.zol.com.cn^
+||icon.zol.com.cn$script
+||detail.zol.com.cn$script
+||zol-img.com.cn/app/qrimg
+||zol-img.com.cn/detail_ad/
 ||fenxm.com/zb_users/upload/2022/03/
 ||52ybcj.com/wp-content/uploads/2023/07/HK-
 ||dnsdblookup.com/image/banana/
@@ -672,8 +677,6 @@ _track_event
 /webstat
 /webtag
 /webtrack
-/webvitals
-/web-vitals
 /wp-slimstat
 /wstat.
 /wstats.
