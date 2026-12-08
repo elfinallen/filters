@@ -12,7 +12,6 @@
 ||apkpure.com/api-shares
 ||apkpure.com/static-2/assets/js/
 ||ipadown.com/tophub/assets/js/
-||xiaoyi.vc/wp-content/uploads/
 ||apphot.cc/wp-content/plugins/
 ||appinn.com/wp-content/plugins/
 ||freedidi.com/wp-content/plugins/
@@ -145,6 +144,7 @@ assets/ads/
 /getAds
 /getAdsdata
 /getOneAds
+/google-ads.
 /guanggao
 /guesslike
 /instantpage
@@ -303,9 +303,15 @@ _tj.js
 .net/stats
 .com/analytics
 .net/analytics
+/googleanalytics
+/google-analytics
+-google-analytics
+/googlesitekit
 .googletag
 /googletag
 -googletag
+-google-tag
+/google-tag
 -amplitude
 -analytics-collect
 -analytics-event

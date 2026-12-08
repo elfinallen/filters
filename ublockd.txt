@@ -69,7 +69,6 @@
 ||ezoic.com^
 ||ezoic.net^
 ||ferlytc.com^
-||fengkongcloud.com^
 ||gifshow.com^
 ||giphy.com^
 ||gregneegnohoo.com^
@@ -139,6 +138,8 @@
 ||mobileservice.cn^
 ||usergrowth.com.cn^
 ! -> popular
+||umeng.com^
+||umengcloud.com^
 ||facebook.com^
 ||facebook.net^
 ||amazon-adsystem.com^
