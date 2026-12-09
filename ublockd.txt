@@ -60,6 +60,7 @@
 ||braze.com^
 ||checktrustworthiness.com^
 ||clictoload.com^
+||crashlytics.com^
 ||cuddlepolitely.com^
 ||cxense.com^
 ||czguii.com^
@@ -246,6 +247,7 @@
 ||jpush.html5.qq.com^
 ||jsapi.html5.qq.com^
 ||pvstat.html5.qq.com^
+||qbugreport.html5.qq.com^
 ||qbreport.html5.qq.com^
 ||tpush.html5.qq.com^
 ||adfilter.imtt.qq.com^
