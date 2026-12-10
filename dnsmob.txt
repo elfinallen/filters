@@ -92,6 +92,7 @@ acs.m.taobao.com
 ||crash2.zhihu.com^
 ||duga.zhihu.com^
 ||mqtt.zhihu.com^
+||mqtt-internal-public.zhihu.com^
 ||sugar.zhihu.com^
 ||datahub.zhihu.com^
 ||m-cloud.zhihu.com^
