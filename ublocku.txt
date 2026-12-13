@@ -26,6 +26,7 @@
 ||ithome.com/js/common/jump-app
 ||ithome.com/file/dylive/
 ||itdog.cn/assets/site/js/dom-to-image
+||github.com/_private/browser/
 ||outlook.live.com/ows/api/beta/Premium
 ||outlook.live.com/owa/service.svc?action=Subscribe
 ||static.microsoft/owamail/hashed-v1/scripts/owa.worker.Subscribe
@@ -59,12 +60,12 @@
 ||alicdn.com/tps/
 -ad.js
 -ads.js
-/ad.js
-/ads.js
-/adv.js
 _ad.js
 _ads.js
 _adv.js
+/ad.js
+/ads.js
+/adv.js
 /um.js
 /ad_js
 /ad_300

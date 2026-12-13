@@ -37,6 +37,7 @@
 ||pureapk.com^
 ||onezapp.com^
 ||i.apkpure.com^
+||napi.ithome.com^
 ||ruanmei.com^
 ||taisantech.com^
 ||nocookie.net^
@@ -162,6 +163,7 @@
 ||vmonitor.ws.netease.com^
 ||ipservice.ws.126.net^
 ||ip.ws.126.net^
+||res.126.net^
 ||adgeo.163.com^
 ||adgeo.corp.163.com^
 ||bobo.163.com^
@@ -321,7 +323,6 @@
 ||tajs.qq.com^
 ||taobao.qq.com^
 ||tbs.qq.com^
-||tc.qq.com^
 ||tcss.qq.com^
 ||tdc.qq.com^
 ||tmead.y.qq.com^
