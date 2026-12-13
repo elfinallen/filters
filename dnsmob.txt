@@ -10,6 +10,7 @@ cookie
 beacon
 sentry
 applog
+adash
 alimama
 baichuan
 huichuan
@@ -27,9 +28,13 @@ acs.m.taobao.com
 -log.
 -logs-
 -logs.
+-dsp-
+-dsp.
+-mon-
 -mon.
 -report-
 -report.
+-track.
 -x.jd.com^
 -acs.taobao.com^
 -acs.m.taobao.com^
@@ -148,6 +153,7 @@ acs.m.taobao.com
 ||tanx.com^
 ||alimama.cn^
 ||alimama.com^
+||huichuan.sm.cn^
 ||huichuan-mc.sm.cn^
 ||rum.aliyuncs.com^
 ||amdc.alipay.com^
@@ -182,6 +188,18 @@ acs.m.taobao.com
 ||tce.alicdn.com^
 ||umc.danuoyi.alicdn.com^
 ||unidesk.alicdn.com^
+||adashx.ut.uc.cn^
+||adslot.uc.cn^
+||coral-task.uc.cn^
+||coral.uc.cn^
+||upmc.uc.cn^
+||game.uc.cn^
+||gjapplog.uc.cn^
+||gjtrack.uc.cn^
+||h-adashx.ut.uc.cn^
+||navigis.uc.cn^
+||partner.uc.cn^
+||woodpecker.uc.cn^
 ||adashx.ut.amap.com^
 ||adiu.amap.com^
 ||amap-aos-info-nogw.amap.com^
@@ -189,7 +207,6 @@ acs.m.taobao.com
 ||cgicol.amap.com^
 ||dualstack-cgicol.amap.com^
 ||h-adashx.ut.amap.com^
-||v6-adashx.ut.amap.com^
 ||orange-dc.alibaba.com^
 ||orange-dc.m.taobao.com^
 ||accscdn.m.taobao.com^
@@ -219,7 +236,6 @@ acs.m.taobao.com
 ||audid-api.taobao.com^
 ||baichuan-sdk.taobao.com^
 ||bcfeedback.taobao.com^
-||c-adash.m.taobao.com^
 ||click.taobao.com^
 ||cloudvideocdn.taobao.com^
 ||count.taobao.com^
@@ -239,7 +255,6 @@ acs.m.taobao.com
 ||ju.taobao.com^
 ||julang.taobao.com^
 ||live*.taobao.com^
-||m-adash.m.taobao.com^
 ||miniapp.taobao.com^
 ||nbsdk-baichuan.taobao.com^
 ||openjmacs.m.taobao.com^
@@ -259,7 +274,6 @@ acs.m.taobao.com
 ||umengacs.m.taobao.com^
 ||umengjmacs.m.taobao.com^
 ||unitacs.m.taobao.com^
-||v6-adashx.ut.taobao.com^
 ||video*.taobao.com^
 ||wxs.qq.com^
 ||wxsnsdy.*.qq.com^
@@ -284,6 +298,8 @@ acs.m.taobao.com
 ||google.com^
 ||googleusercontent.com^
 ||youtube.com^
+||firebase.googleapis.com^
+||firebaseinstallations.googleapis.com^
 ! -> ISP
 ||id6.me^
 ||189.cn^

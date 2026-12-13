@@ -148,8 +148,6 @@
 ||udbdf.apkpure.com^
 ||tapi.apkpure.com^
 ||improving.duckduckgo.com^
-||firebase.googleapis.com^
-||firebaseinstallations.googleapis.com^
 ||googleads.com^
 ||googleadservices.com^
 ||googleanalytics.com^
