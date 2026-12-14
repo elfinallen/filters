@@ -2,24 +2,6 @@
 ! Description: Mobile DNS Filter.
 ! Expires: 5 days
 ! -> popular
-httpsdns
-mobads
-umeng
-pixel
-cookie
-beacon
-sentry
-applog
-adash
-alimama
-baichuan
-huichuan
-pangolin
-pglstatp
-doubleclick
-tsdk.vivo.com.cn
-acs.taobao.com
-acs.m.taobao.com
 -ad-
 -ad.
 -ads-
@@ -294,10 +276,6 @@ acs.m.taobao.com
 ||getui.net^
 ||msn.com^
 ||msn.net^
-||gstatic.com^
-||google.com^
-||googleusercontent.com^
-||youtube.com^
 ||firebase.googleapis.com^
 ||firebaseinstallations.googleapis.com^
 ! -> ISP
