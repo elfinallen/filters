@@ -41,7 +41,6 @@ doubleclick
 -x.jd.com^
 -acs.taobao.com^
 -acs.m.taobao.com^
--stsdk.vivo.com.cn^
 -static.vivo.com.cn^
 -sentinel.vivo.com.cn^
 ||wwstat.com^
@@ -53,13 +52,12 @@ doubleclick
 ||browserconf.vivo.com.cn^
 ||browserplat.vivo.com.cn^
 ||sentinelapi.vivo.com.cn^
-||st-sl.vivo.com.cn^
-||stsdk.vivo.com.cn^
 ||shuzilm.cn^
 ||aiclk.com^
 ||dongfou.com^
 ||kwaizt.com^
 ||mongac.com^
+||zztfly.com^
 ||huixuanjiasu.com^
 ||njzywangluo.com^
 ||wingmob.com^

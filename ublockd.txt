@@ -178,6 +178,12 @@
 ||ipservice.163.com^
 ||nex.163.com^
 ||nex.corp.163.com^
+||account.wandoujia.com^
+||fourier.alibaba.com^
+||umdc.alibabachengdun.net^
+||mum.alibabachengdun.net^
+||mum.alibabachengdun.com^
+||acs-mum.alibabachengdun.com^
 ||tanx.com^
 ||mmstat.com^
 ||alimama.cn^
@@ -198,10 +204,6 @@
 ||navigis.uc.cn^
 ||partner.uc.cn^
 ||woodpecker.uc.cn^
-||umdc.alibabachengdun.net^
-||mum.alibabachengdun.net^
-||mum.alibabachengdun.com^
-||acs-mum.alibabachengdun.com^
 ||aecpm.alicdn.com^
 ||afp.alicdn.com^
 ||afpmm.alicdn.com^
