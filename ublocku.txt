@@ -333,12 +333,8 @@ _event_track
 _impression
 _pixel
 _track_event
-/AccessLog
-/acclog
-/acctag
 /acecounter
 /addLinker
-/addLinkerEvents
 /affiliate
 /alog.
 /amp.
@@ -375,7 +371,6 @@ _track_event
 /api/collect
 /api/event
 /api/log
-/api/logging
 /api/metrics
 /api/ping
 /api/report
@@ -427,12 +422,9 @@ _track_event
 /cnt.php?
 /collector
 /comscore
-/consent
 /counter
 /countly
 /countpixel
-/counts
-/countstat
 /csi?
 /csi_204?
 /csp?
@@ -461,7 +453,9 @@ _track_event
 /evergage
 /exactag
 /fbevents
-/fingerprint
+/fingerprint-
+/fingerprint.js
+/fingerprint.min.js
 /fingerprint2
 /fingerprint3
 /fingerprintjs
@@ -469,7 +463,6 @@ _track_event
 /firehose
 /fprnt.
 /fptrk.
-/g/collect
 /gaaddons
 /ganalytics
 /gatag
@@ -510,9 +503,7 @@ _track_event
 /keen-track
 /keen.
 /keypress.
-/linktrack.
-/linktracker.
-/linktracking.
+/linktrack
 /log-collect
 /log-event
 /log_event
@@ -557,7 +548,6 @@ _track_event
 /logs/report
 /logstat
 /logview
-/lre-event
 /matomo
 /metric
 /mistat
@@ -604,7 +594,6 @@ _track_event
 /segment/api
 /segment/js
 /sensor
-/sensorsdata
 /sentry
 /sessioncam
 /shinystat
